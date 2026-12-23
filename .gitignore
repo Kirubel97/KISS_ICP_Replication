@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*_venv/
+
+# ROS 2
+build/
+install/
+log/
+
+# Large datasets and recordings
+datasets/
+*.bag
+*.db3
+*.mcap
+*.zip
+
+# Generated trajectories
+*.kitti
+
+# Editor and temporary files
+.vscode/
+*.bak
+*.tmp
